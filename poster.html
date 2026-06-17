@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>今日手气 · 宣传海报</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #030d12;
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      padding: 24px;
+    }
+    .poster {
+      width: min(420px, 100%);
+      aspect-ratio: 9 / 16;
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      border: 1px solid rgba(106, 224, 190, 0.25);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
+      background:
+        radial-gradient(circle at 50% 18%, rgba(106, 224, 190, 0.22), transparent 42%),
+        radial-gradient(circle at 80% 70%, rgba(255, 210, 90, 0.08), transparent 35%),
+        linear-gradient(165deg, #06141b 0%, #0a2a2d 45%, #142923 100%);
+      color: #edf8f5;
+      display: flex;
+      flex-direction: column;
+      padding: 36px 28px 32px;
+    }
+    .badge {
+      align-self: center;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      background: rgba(106, 224, 190, 0.12);
+      border: 1px solid rgba(106, 224, 190, 0.35);
+      color: #9ee8d4;
+    }
+    .palm-icon {
+      align-self: center;
+      margin: 28px 0 20px;
+      width: 100px;
+      height: 100px;
+      opacity: 0.85;
+    }
+    h1 {
+      text-align: center;
+      font-size: clamp(28px, 7vw, 34px);
+      line-height: 1.25;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff 0%, #a8f0dc 55%, #ffd25a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hook {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #c9e8e0;
+      font-weight: 500;
+    }
+    .hook em {
+      font-style: normal;
+      color: #ffd25a;
+    }
+    .features {
+      margin-top: 28px;
+      display: grid;
+      gap: 12px;
+      flex: 1;
+    }
+    .feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(13, 43, 48, 0.65);
+      border: 1px solid rgba(205, 246, 235, 0.12);
+    }
+    .feature-icon {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      background: linear-gradient(135deg, rgba(106, 224, 190, 0.25), rgba(255, 210, 90, 0.15));
+    }
+    .feature strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .feature span {
+      font-size: 13px;
+      color: #9eb8b3;
+      line-height: 1.45;
+    }
+    .cta-block {
+      margin-top: auto;
+      text-align: center;
+    }
+    .qr-wrap {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .qr-box {
+      padding: 10px;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+    .qr-box img {
+      display: block;
+      width: 132px;
+      height: 132px;
+    }
+    .qr-hint {
+      font-size: 13px;
+      color: #9ee8d4;
+      letter-spacing: 0.06em;
+    }
+    .cta-text {
+      font-size: 15px;
+      color: #b8d4ce;
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+    .url {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #06141b;
+      background: linear-gradient(135deg, #6ae0be 0%, #ffd25a 100%);
+      box-shadow: 0 8px 28px rgba(106, 224, 190, 0.35);
+      text-decoration: none;
+    }
+    .disclaimer {
+      margin-top: 14px;
+      font-size: 11px;
+      color: #6a8580;
+    }
+    @media print {
+      body { background: white; padding: 0; }
+      .poster { box-shadow: none; border-radius: 0; width: 100%; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="poster">
+    <div class="badge">AI · 手相 · 行动签</div>
+
+    <svg class="palm-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="50" cy="50" r="48" stroke="rgba(106,224,190,0.3)" stroke-width="1"/>
+      <path d="M50 78 C38 72 32 58 34 44 C36 30 44 22 50 18 C56 22 64 30 66 44 C68 58 62 72 50 78Z" stroke="#6ae0be" stroke-width="1.5" fill="rgba(106,224,190,0.08)"/>
+      <path d="M50 72 V38 M42 52 Q50 48 58 52 M40 62 Q50 58 60 62" stroke="#9ee8d4" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>
+
+    <h1>今日手气<br/>AI 手相行动签</h1>
+
+    <p class="hook">
+      拍张手掌，<em>3 秒</em>读懂今天<br/>
+      该冲、该稳，还是该收手
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">✦</div>
+        <div>
+          <strong>AI 掌纹解读</strong>
+          <span>手气评分 + 行动关键词 + 今日宜忌，说人话、能执行</span>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <div>
+          <strong>场景深度签</strong>
+          <span>签单谈判 · 大件消费 · 感情约会 · 跳槽涨薪，专项解读</span>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">↗</div>
+        <div>
+          <strong>分享加持手气</strong>
+          <span>晒行动签、拉好友，手气值一起涨</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-block">
+      <p class="cta-text">
+        别瞎猜运势了——<br/>
+        让 AI 替你的手掌说一句话
+      </p>
+      <div class="qr-wrap">
+        <div class="qr-box">
+          <img src="./qr-sx.nnaigc.com.png" width="132" height="132" alt="扫码访问 sx.nnaigc.com" />
+        </div>
+        <span class="qr-hint">扫码立即体验</span>
+      </div>
+      <a class="url" href="https://sx.nnaigc.com">sx.nnaigc.com</a>
+      <p class="disclaimer">仅供娱乐 · 不构成专业建议</p>
+    </div>
+  </article>
+</body>
+</html>
