@@ -1,14 +1,10 @@
 # 今日手气 · AI 手相行动签
 
-![宣传海报](./poster-今日手气.png)
+![宣传海报](./poster-今日手气.jpg)
 
-**线上体验：** [https://sx.nnaigc.com](https://sx.nnaigc.com) · **扫码体验 👇**
+**线上体验：** [https://sx.nnaigc.com](https://sx.nnaigc.com)
 
-<p align="center">
-  <img src="./qr-sx.nnaigc.com.png" width="160" alt="扫码访问 sx.nnaigc.com" />
-</p>
-
-<p align="center"><strong>纯宣传仓库</strong> · 不含业务源码 · 体验入口 <a href="https://sx.nnaigc.com">sx.nnaigc.com</a></p>
+<p align="center"><strong>纯宣传仓库</strong> · 不含业务源码 · 海报内已含扫码二维码</p>
 
 ---
 
@@ -73,10 +69,9 @@
 
 | 文件 | 说明 |
 |------|------|
-| [poster.html](./poster.html) | 可浏览器打开 / 截图 / 打印的宣传海报页（含网址二维码） |
-| [poster-今日手气.png](./poster-今日手气.png) | 竖版宣传海报图片（含网址二维码） |
-| [poster-今日手气-ai版.png](./poster-今日手气-ai版.png) | AI 生成版海报（备选） |
-| [qr-sx.nnaigc.com.png](./qr-sx.nnaigc.com.png) | 官网二维码（单独使用） |
+| [poster-今日手气.jpg](./poster-今日手气.jpg) | **官方宣传海报**（含网址 + 二维码，可直接转发） |
+| [qr-sx.nnaigc.com.png](./qr-sx.nnaigc.com.png) | 官网二维码（单独使用，备用） |
+| [poster.html](./poster.html) | 网页版海报（备用） |
 
 ### 本地预览海报
 
