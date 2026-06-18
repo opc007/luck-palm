@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1" />
+  <title>今日手气 · 宣传海报 v2</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap");
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+      background: #061812;
+    }
+
+    .poster {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      color: #edf8f5;
+      background:
+        radial-gradient(ellipse 90% 50% at 50% 0%, rgba(106, 224, 190, 0.18), transparent 60%),
+        radial-gradient(circle at 15% 85%, rgba(255, 210, 90, 0.08), transparent 40%),
+        radial-gradient(circle at 85% 70%, rgba(106, 224, 190, 0.06), transparent 35%),
+        linear-gradient(180deg, #071a16 0%, #0b2e28 38%, #0f3a32 62%, #071812 100%);
+    }
+
+    /* 竹影装饰 */
+    .bamboo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 280px;
+      opacity: 0.35;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='280' viewBox='0 0 1080 280'%3E%3Cpath d='M80 280 Q120 120 90 0 M95 280 Q140 140 110 20 M820 280 Q860 100 830 0 M835 280 Q880 130 850 30' stroke='%236ae0be' stroke-width='2' fill='none' opacity='.4'/%3E%3Cpath d='M200 280 Q230 160 210 40 M400 280 Q430 150 415 60' stroke='%239ee8d4' stroke-width='1.5' fill='none' opacity='.25'/%3E%3C/svg%3E") center top / cover no-repeat;
+    }
+
+    /* 底部云纹 */
+    .clouds {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 420px;
+      opacity: 0.5;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='420' viewBox='0 0 1080 420'%3E%3Cellipse cx='540' cy='420' rx='620' ry='180' fill='%230a2820'/%3E%3Cpath d='M0 380 Q180 300 360 360 T720 340 T1080 380 L1080 420 L0 420Z' fill='%230d3530' opacity='.8'/%3E%3Cpath d='M100 400 Q300 340 500 390 T900 370' stroke='%236ae0be' stroke-width='1' fill='none' opacity='.2'/%3E%3C/svg%3E") center bottom / cover no-repeat;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 72px 64px 80px;
+    }
+
+    .tag {
+      padding: 10px 28px;
+      border-radius: 999px;
+      font-size: 26px;
+      letter-spacing: 0.28em;
+      color: #9ee8d4;
+      border: 1px solid rgba(106, 224, 190, 0.45);
+      background: rgba(106, 224, 190, 0.08);
+    }
+
+    h1 {
+      margin-top: 36px;
+      font-family: "Noto Serif SC", serif;
+      font-size: 108px;
+      font-weight: 900;
+      line-height: 1.12;
+      text-align: center;
+      background: linear-gradient(165deg, #fff8e7 0%, #ffd25a 35%, #e8c96a 55%, #a8f0dc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 4px 24px rgba(255, 210, 90, 0.25));
+    }
+
+    .subtitle {
+      margin-top: 20px;
+      font-family: "Noto Serif SC", serif;
+      font-size: 36px;
+      letter-spacing: 0.35em;
+      color: rgba(255, 232, 180, 0.92);
+    }
+
+    .hook {
+      margin-top: 32px;
+      font-size: 34px;
+      line-height: 1.65;
+      text-align: center;
+      color: #c9e8e0;
+      max-width: 820px;
+    }
+
+    .hook em {
+      font-style: normal;
+      color: #ffd25a;
+      font-weight: 700;
+    }
+
+    /* 主视觉区 */
+    .hero {
+      margin-top: 48px;
+      position: relative;
+      width: 880px;
+      height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pedestal {
+      position: absolute;
+      bottom: 20px;
+      width: 360px;
+      height: 80px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse, rgba(255,210,90,0.15), transparent 70%);
+    }
+
+    .palm-wrap {
+      position: relative;
+      z-index: 2;
+    }
+
+    .palm-svg {
+      width: 340px;
+      height: 340px;
+      filter: drop-shadow(0 12px 40px rgba(106, 224, 190, 0.3));
+    }
+
+    .phone {
+      position: absolute;
+      right: 40px;
+      top: 40px;
+      width: 280px;
+      height: 560px;
+      border-radius: 36px;
+      padding: 12px;
+      background: linear-gradient(145deg, #2a2a2a, #0a0a0a);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5), 0 0 0 2px rgba(255,255,255,0.08);
+      transform: rotate(6deg);
+    }
+
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 28px;
+      background: linear-gradient(180deg, #0d3530, #071812);
+      padding: 28px 22px;
+      overflow: hidden;
+    }
+
+    .phone-screen .label {
+      font-size: 18px;
+      color: #9ee8d4;
+      margin-bottom: 16px;
+    }
+
+    .phone-card {
+      padding: 20px;
+      border-radius: 16px;
+      background: rgba(106, 224, 190, 0.12);
+      border: 1px solid rgba(106, 224, 190, 0.25);
+    }
+
+    .phone-card strong {
+      display: block;
+      font-size: 26px;
+      color: #ffd25a;
+      margin-bottom: 10px;
+    }
+
+    .phone-card p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #b8d4ce;
+    }
+
+    .phone-score {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 18px;
+      color: #9ee8d4;
+    }
+
+    .phone-score span:last-child {
+      font-size: 42px;
+      font-weight: 700;
+      color: #ffd25a;
+    }
+
+    /* 功能点 */
+    .features {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      width: 100%;
+    }
+
+    .feat {
+      padding: 22px 18px;
+      border-radius: 20px;
+      text-align: center;
+      background: rgba(13, 43, 48, 0.55);
+      border: 1px solid rgba(205, 246, 235, 0.12);
+    }
+
+    .feat-icon {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .feat strong {
+      display: block;
+      font-size: 26px;
+      margin-bottom: 6px;
+      color: #e8f5f2;
+    }
+
+    .feat span {
+      font-size: 20px;
+      color: #8aa8a2;
+      line-height: 1.4;
+    }
+
+    /* 二维码区 — 精致卡片 */
+    .cta {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .qr-card {
+      position: relative;
+      padding: 28px 32px 24px;
+      border-radius: 28px;
+      background: linear-gradient(165deg, rgba(255,255,255,0.98) 0%, rgba(245,252,250,0.96) 100%);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35),
+        0 0 0 1px rgba(106, 224, 190, 0.3),
+        inset 0 1px 0 rgba(255,255,255,0.9);
+    }
+
+    .qr-card::before {
+      content: "";
+      position: absolute;
+      inset: -3px;
+      border-radius: 31px;
+      background: linear-gradient(135deg, #6ae0be, #ffd25a, #6ae0be);
+      z-index: -1;
+      opacity: 0.85;
+    }
+
+    .qr-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .qr-inner img {
+      display: block;
+      width: 240px;
+      height: 240px;
+      border-radius: 12px;
+    }
+
+    .scan-text {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.35em;
+      color: #0a2e28;
+      padding-left: 0.35em;
+    }
+
+    .url-bar {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 48px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(106,224,190,0.18), rgba(255,210,90,0.12));
+      border: 1px solid rgba(106, 224, 190, 0.35);
+    }
+
+    .url-bar .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #6ae0be;
+      box-shadow: 0 0 12px #6ae0be;
+    }
+
+    .url-bar span {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      background: linear-gradient(90deg, #6ae0be, #ffd25a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .disclaimer {
+      font-size: 20px;
+      color: #5a7570;
+      letter-spacing: 0.1em;
+    }
+  </style>
+</head>
+<body>
+  <article class="poster">
+    <div class="bamboo"></div>
+    <div class="clouds"></div>
+
+    <div class="content">
+      <div class="tag">AI · 手相 · 行动签</div>
+
+      <h1>今日手气</h1>
+      <p class="subtitle">AI 手相行动签</p>
+
+      <p class="hook">
+        拍张手掌，<em>3 秒</em>读懂今天<br/>
+        该冲、该稳，还是该收手
+      </p>
+
+      <div class="hero">
+        <div class="pedestal"></div>
+        <div class="palm-wrap">
+          <svg class="palm-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#6ae0be" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="#6ae0be" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffd25a"/>
+                <stop offset="100%" stop-color="#6ae0be"/>
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="90" fill="url(#glow)"/>
+            <path d="M100 165 C70 155 55 130 58 95 C60 65 75 45 100 38 C125 45 140 65 142 95 C145 130 130 155 100 165Z" fill="rgba(20,60,55,0.6)" stroke="rgba(158,232,212,0.4)" stroke-width="1"/>
+            <path d="M100 150 V55 M78 105 Q100 95 122 105 M72 125 Q100 118 128 125 M85 80 Q100 75 115 80" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" fill="none" filter="drop-shadow(0 0 6px rgba(255,210,90,0.6))"/>
+            <circle cx="72" cy="78" r="4" fill="#ffd25a"/>
+            <text x="52" y="72" fill="#ffd25a" font-size="11" font-family="sans-serif">事业</text>
+            <circle cx="128" cy="88" r="4" fill="#ffd25a"/>
+            <text x="132" y="92" fill="#ffd25a" font-size="11" font-family="sans-serif">感情</text>
+            <circle cx="100" cy="68" r="4" fill="#ffd25a"/>
+            <text x="104" y="72" fill="#ffd25a" font-size="11" font-family="sans-serif">财运</text>
+          </svg>
+        </div>
+
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="label">今日行动建议</div>
+            <div class="phone-card">
+              <strong>宜 · 果断出手</strong>
+              <p>财运线上扬，贵人运在线。该推进的事别犹豫，下午是黄金窗口。</p>
+            </div>
+            <div class="phone-score">
+              <span>综合手气</span>
+              <span>85</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features">
+        <div class="feat">
+          <div class="feat-icon">✦</div>
+          <strong>AI 掌纹</strong>
+          <span>手气评分<br/>行动关键词</span>
+        </div>
+        <div class="feat">
+          <div class="feat-icon">⚡</div>
+          <strong>场景深度签</strong>
+          <span>搞钱 · 消费<br/>感情 · 跳槽</span>
+        </div>
+        <div class="feat">
+          <div class="feat-icon">↗</div>
+          <strong>分享加持</strong>
+          <span>晒行动签<br/>手气一起涨</span>
+        </div>
+      </div>
+
+      <div class="cta">
+        <div class="qr-card">
+          <div class="qr-inner">
+            <img src="./qr-sx.nnaigc.com.png" width="240" height="240" alt="扫码访问 sx.nnaigc.com" />
+            <span class="scan-text">扫码体验</span>
+          </div>
+        </div>
+        <div class="url-bar">
+          <span class="dot"></span>
+          <span>sx.nnaigc.com</span>
+        </div>
+        <p class="disclaimer">仅供娱乐 · 不构成专业建议</p>
+      </div>
+    </div>
+  </article>
+</body>
+</html>

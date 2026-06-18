@@ -8,8 +8,22 @@
 
 ## 海报说明
 
-> **注意：** AI 生成的海报里，二维码往往是「画出来的假码」，微信长按无法识别。  
-> 当前仓库中的 `poster-今日手气.jpg` 已替换为**真实可扫二维码**（指向 https://sx.nnaigc.com）。
+当前 **`poster-今日手气.jpg`** 为 **1080×1920 竖版海报**（导出 2x 高清），国风深色 + 金绿配色，**真实可扫二维码**已融入底部卡片设计（非 AI 假码）。
+
+| 文件 | 说明 |
+|------|------|
+| [poster-今日手气.jpg](./poster-今日手气.jpg) | **官方竖版宣传海报**（推荐转发） |
+| [poster-v2.html](./poster-v2.html) | 海报设计源文件（可浏览器预览 / 修改后重新导出） |
+| [qr-sx.nnaigc.com.png](./qr-sx.nnaigc.com.png) | 高清官网二维码（备用） |
+| [export-poster.mjs](./export-poster.mjs) | 导出脚本：`node export-poster.mjs` |
+
+### 重新导出海报
+
+```bash
+cd promo
+npm install playwright   # 首次需要
+node export-poster.mjs
+```
 
 ---
 
@@ -72,9 +86,9 @@
 
 | 文件 | 说明 |
 |------|------|
-| [poster-今日手气.jpg](./poster-今日手气.jpg) | **官方宣传海报**（含网址 + 二维码，可直接转发） |
+| [poster-今日手气.jpg](./poster-今日手气.jpg) | **官方竖版宣传海报**（含真实可扫二维码） |
+| [poster-v2.html](./poster-v2.html) | 网页版设计源稿 |
 | [qr-sx.nnaigc.com.png](./qr-sx.nnaigc.com.png) | 官网二维码（单独使用，备用） |
-| [poster.html](./poster.html) | 网页版海报（备用） |
 
 ### 本地预览海报
 
